@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-11-28 09:01:44,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
+2026-11-30 07:39:00,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 
 港澳频道,#genre#
 翡翠台,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
@@ -45,6 +45,7 @@ TVB Plus,https://10.fast.hidns.vip/163189/tvbp/
 凤凰香港,http://r.jdshipin.com/yDoTN
 凤凰香港,http://r.jdshipin.com/NfC0f
 凤凰香港,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
+凤凰卫视,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 香港卫视,http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8
 香港卫视,https://stream1.freetv.fun/5335c88a9a7d8b74173b491f480d4f94e8d3bd596af54478106aa2399e6c7917.ctv
