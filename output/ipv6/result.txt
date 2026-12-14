@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-12 17:06:21,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
+2026-12-14 15:23:13,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 
 港澳频道,#genre#
 翡翠台,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
@@ -20,8 +20,11 @@
 明珠台,http://php.jdshipin.com/TVOD/iptv.php?id=mzt
 明珠台,http://cdn5.163189.xyz/163189/mztvtt
 明珠台,http://cdn5.163189.xyz/163189/mzt
+明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
 华丽翡翠台,http://r.jdshipin.com/thuYX
 华丽翡翠台,https://cdn6.cc.cd/163189/jade
+华丽翡翠台,https://cdn3.indevs.in/stream/live/hlt/
+华丽翡翠台,https://cdn3.indevs.in/stream/live/jade/
 翡翠台4K,http://php.jdshipin.com/TVOD/iptv.php?id=fct4
 翡翠台4K,http://php.jdshipin.com/TVOD/iptv.php?id=fct
 翡翠台4K,http://php.jdshipin.com/TVOD/iptv.php?id=fct2
@@ -31,6 +34,7 @@ TVB星河,http://cc.123.rr.kg/163189/tvbxh
 TVB星河,https://10.fast.hidns.vip/163189/xinghe/
 TVB星河,http://cdn5.163189.xyz/163189/tvbxh
 TVB星河,http://cdn5.163189.xyz/163189/tvbxh2
+TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
 TVB Plus,http://r.jdshipin.com/Nr5jq
 TVB Plus,http://r.jdshipin.com/ndGgS
 TVB Plus,https://cdn6.cc.cd/163189/tvbp
@@ -68,17 +72,28 @@ TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe
 纬来育乐,https://live.catvod.com/live.php?id=videolandmax
 
 央视频道,#genre#
+CCTV-1,http://cdn5.163189.xyz/163189/cctv1
+CCTV-1,http://cdn5.163189.xyz/163189/rthk33
+CCTV-1,http://go.kdsvip.top/ysp/cctv1
 CCTV-2,https://epg.pw/stream/f86540c126a751cc707e3805911549bd077fb5a7f0f53a824212d75addea3747.m3u8
 CCTV-2,http://go.kdsvip.top/ysp/cctv2
+CCTV-2,http://cdn5.163189.xyz/163189/cctv2
+CCTV-3,http://cdn5.163189.xyz/163189/cctv3
 CCTV-4,http://go.kdsvip.top/ysp/cctv4
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
+CCTV-6,http://go.kdsvip.top/ysp/cctv6
 CCTV-7,http://go.kdsvip.top/ysp/cctv7
 CCTV-9,https://xykt-fix.github.io/Y77.m3u8
 CCTV-12,http://go.kdsvip.top/ysp/cctv12
+CCTV-12,http://cdn5.163189.xyz/163189/cctv12
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
+CCTV-14,http://cdn5.163189.xyz/163189/cctv14
+CCTV-15,http://go.kdsvip.top/ysp/cctv15
 CCTV-16,https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8
 CCTV-16,http://go.kdsvip.top/ysp/cctv16
+CCTV-16,http://cdn5.163189.xyz/163189/cctv16
+CCTV-17,http://cdn5.163189.xyz/163189/cctv17
 CETV-1,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv1/51/20240709/index.m3u8?msisdn=84b3ae6b205aed366b8e904acededaae&mdspid=&spid=699004&netType=0&sid=5910022150&pid=2028597139&timestamp=20261107075112&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=923287154&ParentNodeID=-99&assertID=5910022150&client_ip=39.103.182.111&SecurityKey=20261107075112&promotionId=&mvid=5900006636&mcid=500020&playurlVersion=WX-A1-9.10.1-SNAPSHOT&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=55234834f8be1e486b83c2460cf13917&ddCalcu=7515v92a33d14af8c3046f482bce318eb468&sv=10004&ct=android
 CETV-1,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/cetv1
 CETV-1,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/923287154
@@ -135,7 +150,9 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 浙江卫视,http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796767439-54e918b4ba08558d439fb366d3f3becb-0-970b0d483658d78a29d67fd259e45fff
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797116727-aa9d3a677867a4289b0cd285b1cc5ad9-0-11e0ed8c3ac6695dacb6a90cfee5275e
 黑龙江卫视,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+黑龙江卫视,http://go.kdsvip.top/ysp/hljws
 安徽卫视,http://go.kdsvip.top/ysp/ahws
 重庆卫视,http://go.kdsvip.top/ysp/cqws
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
@@ -147,7 +164,9 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 广西卫视,http://go.kdsvip.top/ysp/gxws
 海南卫视,http://go.kdsvip.top/ysp/hainws
 河北卫视,https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817
+河北卫视,http://go.kdsvip.top/ysp/hbws
 吉林卫视,http://go.kdsvip.top/ysp/jlws
+江西卫视,http://go.kdsvip.top/ysp/jxws
 辽宁卫视,https://www.goodiptv.club/douyu/9403738
 内蒙古卫视,https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 内蒙古卫视,http://go.kdsvip.top/ysp/nmgws
@@ -155,6 +174,9 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 青海卫视,http://go.kdsvip.top/ysp/qhws
 山东卫视,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 山西卫视,http://go.kdsvip.top/ysp/sxiws
+陕西卫视,http://go.kdsvip.top/ysp/sxws
 三沙卫视,http://go.kdsvip.top/ysp/ssws
 天津卫视,http://go.kdsvip.top/ysp/tjws
 西藏卫视,http://go.kdsvip.top/ysp/xzws
+新疆卫视,http://go.kdsvip.top/ysp/xjws
+云南卫视,http://go.kdsvip.top/ysp/wnws
