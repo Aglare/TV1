@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-16 16:25:45,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
+2026-12-18 05:48:34,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 
 港澳频道,#genre#
 翡翠台,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
@@ -81,6 +81,7 @@ CCTV-2,http://go.kdsvip.top/ysp/cctv2
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3
 CCTV-4,http://go.kdsvip.top/ysp/cctv4
+CCTV-4,http://cdn5.163189.xyz/163189/cctv4
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p
 CCTV-6,http://go.kdsvip.top/ysp/cctv6
 CCTV-6,https://epg.pw/stream/c2a78d34141bd7ad12b19b2ab7f3f60f2b8a4c3bdd5c573889aad5bc3b331fe1.m3u8
@@ -155,6 +156,8 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796767439-54e918b4ba08558d439fb366d3f3becb-0-970b0d483658d78a29d67fd259e45fff
 浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797116727-aa9d3a677867a4289b0cd285b1cc5ad9-0-11e0ed8c3ac6695dacb6a90cfee5275e
+浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8
 湖北卫视,http://go.kdsvip.top/ysp/hubws
 黑龙江卫视,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws
@@ -186,6 +189,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 陕西卫视,http://go.kdsvip.top/ysp/sxws
 四川卫视,http://go.kdsvip.top/ysp/scws
 三沙卫视,http://go.kdsvip.top/ysp/ssws
+三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 天津卫视,http://go.kdsvip.top/ysp/tjws
 西藏卫视,http://go.kdsvip.top/ysp/xzws
 新疆卫视,http://go.kdsvip.top/ysp/xjws
