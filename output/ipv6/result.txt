@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-18 05:48:34,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
+2026-12-20 04:52:54,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 
 港澳频道,#genre#
 翡翠台,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
@@ -14,6 +14,7 @@
 翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct
 无线新闻台,http://r.jdshipin.com/CkuBd
 无线新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
+无线新闻台,http://ktpremium.world:2095/live/80996723/20332/492389.ts
 明珠台,http://r.jdshipin.com/ZQ4kN
 明珠台,http://r.jdshipin.com/jUx8K
 明珠台,http://php.jdshipin.com/TVOD/iptv.php?id=mzt2
@@ -21,6 +22,8 @@
 明珠台,http://cdn5.163189.xyz/163189/mztvtt
 明珠台,http://cdn5.163189.xyz/163189/mzt
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
+明珠台,http://ktpremium.world:2095/live/80996723/20332/492386.ts
+明珠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=mzt
 华丽翡翠台,http://r.jdshipin.com/thuYX
 华丽翡翠台,https://cdn6.cc.cd/163189/jade
 华丽翡翠台,https://cdn3.indevs.in/stream/live/hlt/
@@ -36,6 +39,9 @@ TVB星河,https://10.fast.hidns.vip/163189/xinghe/
 TVB星河,http://cdn5.163189.xyz/163189/tvbxh
 TVB星河,http://cdn5.163189.xyz/163189/tvbxh2
 TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
+TVB星河,http://ktpremium.world:2095/live/80996723/20332/492384.ts
+TVB星河,https://cdn.qd.je/163189.php?id=tvbxh
+TVB星河,http://php.jdshipin.com/TVOD/iptv.php?id=tvbxh
 TVB Plus,http://r.jdshipin.com/Nr5jq
 TVB Plus,http://r.jdshipin.com/ndGgS
 TVB Plus,https://cdn6.cc.cd/163189/tvbp
@@ -50,14 +56,19 @@ TVB Plus,https://10.fast.hidns.vip/163189/tvbp/
 凤凰中文,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 凤凰中文,http://cc.123.rr.kg/163189/fhzw
 凤凰中文,http://cdn5.163189.xyz/163189/fhzw
+凤凰中文,http://ktpremium.world:2095/live/80996723/20332/25984.ts
+凤凰中文,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzw
 凤凰资讯,http://r.jdshipin.com/0Rp07
 凤凰资讯,http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
 凤凰资讯,http://cc.123.rr.kg/163189/fhzx
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx
+凤凰资讯,http://ktpremium.world:2095/live/80996723/20332/25985.ts
+凤凰资讯,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzx
 凤凰香港,http://r.jdshipin.com/yDoTN
 凤凰香港,http://r.jdshipin.com/NfC0f
 凤凰香港,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk
+凤凰香港,http://ktpremium.world:2095/live/80996723/20332/492400.ts
 凤凰卫视,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 香港卫视,http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8
@@ -130,6 +141,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 
 广东频道,#genre#
 广东珠江,http://r.jdshipin.com/sE5vO
+广东体育,http://php.jdshipin.com/TVOD/iptv.php?id=gdty
 广州综合,https://168.sryze.cc/163189/gzxw
 广州综合,https://168.sryze.cc/163189/gzzh
 广州影视,https://stream1.freetv.fun/yan-zhou-ying-shi-6.ctv
@@ -158,6 +170,9 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797116727-aa9d3a677867a4289b0cd285b1cc5ad9-0-11e0ed8c3ac6695dacb6a90cfee5275e
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
+浙江卫视,http://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797696336-7f7feadff24e0282ff057964faa25565-0-9224dfecef89ce40cee1a85e8f83076a
+北京卫视,http://go.kdsvip.top/ysp/bjws
 湖北卫视,http://go.kdsvip.top/ysp/hubws
 黑龙江卫视,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws
@@ -175,7 +190,9 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8
 海南卫视,http://go.kdsvip.top/ysp/hainws
 河北卫视,https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817
 河北卫视,http://go.kdsvip.top/ysp/hbws
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
 河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=22e7512813a5714af0e9fb49ee4d5b93&wsTime=1797368918
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=d908052c1d795965d7c5d32b182fe6e4&wsTime=1797710789
 吉林卫视,http://go.kdsvip.top/ysp/jlws
 江西卫视,http://go.kdsvip.top/ysp/jxws
 辽宁卫视,https://www.goodiptv.club/douyu/9403738
