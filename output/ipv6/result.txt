@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-24 06:36:54,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
+2026-12-26 06:27:48,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 
 港澳频道,#genre#
 翡翠台,http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
@@ -16,6 +16,7 @@
 无线新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=wxxw
 无线新闻台,http://ktpremium.world:2095/live/80996723/20332/492389.ts
 无线新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
+无线新闻台,https://cdn.qd.je/163189.php?id=wxxw
 明珠台,http://r.jdshipin.com/ZQ4kN
 明珠台,http://r.jdshipin.com/jUx8K
 明珠台,http://php.jdshipin.com/TVOD/iptv.php?id=mzt2
@@ -25,6 +26,7 @@
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
 明珠台,http://ktpremium.world:2095/live/80996723/20332/492386.ts
 明珠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=mzt
+明珠台,http://php.jdshipin.com:8880/iptv.php?id=mzt
 华丽翡翠台,http://r.jdshipin.com/thuYX
 华丽翡翠台,https://cdn6.cc.cd/163189/jade
 华丽翡翠台,https://cdn3.indevs.in/stream/live/hlt/
@@ -65,6 +67,7 @@ TVB Plus,https://10.fast.hidns.vip/163189/tvbp/
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx
 凤凰资讯,http://ktpremium.world:2095/live/80996723/20332/25985.ts
 凤凰资讯,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhzx
+凤凰资讯,https://cdn.qd.je/163189.php?id=fhzx
 凤凰香港,http://r.jdshipin.com/yDoTN
 凤凰香港,http://r.jdshipin.com/NfC0f
 凤凰香港,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
@@ -83,11 +86,15 @@ TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe
 纬来体育,https://hls-gateway.vpstv.net/streams/477026.m3u8
 纬来育乐,https://live.catvod.com/live.php?id=videolandyule
 纬来育乐,https://live.catvod.com/live.php?id=videolandmax
+美亚电影,http://php.jdshipin.com:8880/smt.php?id=meiyamovie_twn
+美亚电影,http://php.jdshipin.com/TVOD/iptv.php?id=meiya
 
 央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/cctv1
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
 CCTV-1,http://go.kdsvip.top/ysp/cctv1
+CCTV-1,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk33
+CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 CCTV-2,https://epg.pw/stream/f86540c126a751cc707e3805911549bd077fb5a7f0f53a824212d75addea3747.m3u8
 CCTV-2,http://go.kdsvip.top/ysp/cctv2
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2
@@ -101,11 +108,14 @@ CCTV-6,https://epg.pw/stream/c2a78d34141bd7ad12b19b2ab7f3f60f2b8a4c3bdd5c573889a
 CCTV-7,http://go.kdsvip.top/ysp/cctv7
 CCTV-8,http://go.kdsvip.top/ysp/cctv8
 CCTV-9,https://xykt-fix.github.io/Y77.m3u8
+CCTV-9,http://cdn5.163189.xyz/163189/cctv9
+CCTV-11,http://go.kdsvip.top/ysp/cctv11
 CCTV-12,http://go.kdsvip.top/ysp/cctv12
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14
+CCTV-14,http://go.kdsvip.top/ysp/cctv14
 CCTV-15,http://go.kdsvip.top/ysp/cctv15
 CCTV-16,https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8
 CCTV-16,http://go.kdsvip.top/ysp/cctv16
